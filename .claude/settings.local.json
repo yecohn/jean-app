@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /home/josh/jean-app log --oneline -5)"
+    ]
+  }
+}
